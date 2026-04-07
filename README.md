@@ -7,7 +7,7 @@
 
 - 👨‍💻 All of my projects are available at [My Portfolio](https://leader437.github.io/Main-Portfolio/)
 
-- 💬 Ask me about **Html, Css, Scss, Javascript, React, Node, Express, Nest, Webflow**
+- 💬 Ask me about **Html, Css, Scss, Tailwind, Javascript, React, Node, Express, Nest, Webflow**
 
 - 📫 How to reach me **connect.saifurrehman@gmail.com**
 
