@@ -5,9 +5,9 @@
 
 - 🌱 I’m currently learning **Typescript**
 
-- 👨‍💻 All of my projects are available at [My Portfolio](http://saifurrehmanzahid.me/Main-Portfolio/)
+- 👨‍💻 All of my projects are available at [My Portfolio](https://leader437.github.io/Main-Portfolio/)
 
-- 💬 Ask me about **Html, Css, Scss, Javascript, React**
+- 💬 Ask me about **Html, Css, Scss, Javascript, React, Node, Express, Nest, Webflow**
 
 - 📫 How to reach me **connect.saifurrehman@gmail.com**
 
