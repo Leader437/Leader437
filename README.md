@@ -2,15 +2,15 @@
 <a href="mailto:connect.saifurrehman@gmail.com?subject=Project%20idea">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/header-phone.svg">
-    <img src="assets/header.svg" width="100%" alt="Hi. I'm the README. He's building. Saif ur Rehman Zahid, full-stack developer.">
+    <img src="assets/header.svg" width="100%" alt="Works on my machine. Yours too. Saif ur Rehman Zahid, full-stack developer.">
   </picture>
 </a>
 </p>
 
-He builds the page people see, and everything working behind it: logins, payments, admin panels, the database. His website already does the talking, so I asked for a turn.
+I'm Saif. I build the page people see, and everything working behind it: logins, payments, admin panels, the database. You only have to explain it once.
 
 <p>
-  <a href="mailto:connect.saifurrehman@gmail.com?subject=Project%20idea"><img src="assets/btn-idea.svg" height="42" alt="Send him your idea"></a>&nbsp;
+  <a href="mailto:connect.saifurrehman@gmail.com?subject=Project%20idea"><img src="assets/btn-idea.svg" height="42" alt="Send me your idea"></a>&nbsp;
   <a href="https://www.linkedin.com/in/saif-developer/"><img src="assets/btn-linkedin.svg" height="42" alt="LinkedIn"></a>&nbsp;
   <a href="https://www.upwork.com/freelancers/~0127e549739810c4bb"><img src="assets/btn-upwork.svg" height="42" alt="Upwork"></a>
 </p>
@@ -22,7 +22,7 @@ He builds the page people see, and everything working behind it: logins, payment
     <td width="50%" valign="top">
       <a href="https://wapsiload.vercel.app"><img src="assets/wapsiload.webp" width="100%" alt="WapsiLoad home page"></a>
       <h3>WapsiLoad</h3>
-      Can't stand waste. Trucks drive home half empty, so it sells the gap by the kilo. Made at a webathon by a team of two: Saif did the design and the front end.
+      Can't stand waste. Trucks drive home half empty, so it sells the gap by the kilo. Made at a webathon by a team of two: I did the design and the front end.
       <br><br>
       <code>React</code> <code>TypeScript</code> <code>NestJS</code> <code>PostgreSQL</code>
       <br><br>
@@ -31,7 +31,7 @@ He builds the page people see, and everything working behind it: logins, payment
     <td width="50%" valign="top">
       <img src="assets/stockforge.webp" width="100%" alt="Stockforge stock dashboard, filled with made-up data">
       <h3>Stockforge</h3>
-      The serious one. Works in a medicine shop: counts the stock, writes the bills, knows which cough syrup expires first. Saif built all of it.
+      The serious one. Works in a medicine shop: counts the stock, writes the bills, knows which cough syrup expires first. I built all of it.
       <br><br>
       <code>Electron</code> <code>React</code> <code>TypeScript</code> <code>SQLite</code>
       <br><br>
@@ -80,35 +80,35 @@ He builds the page people see, and everything working behind it: logins, payment
   </tr>
 </table>
 
-## Go on, read his code
+## Go on, read the code
 
 You're on GitHub. I know why you're here.
 
-- **[portfolio-v3](https://github.com/Leader437/portfolio-v3)**: my big sister, the website. Plain HTML, CSS and JavaScript, and she never stops talking.
+- **[portfolio-v3](https://github.com/Leader437/portfolio-v3)**: my website. Plain HTML, CSS and JavaScript. It talks about me behind my back.
 - **[webathon-project](https://github.com/Leader437/webathon-project)**: everything under WapsiLoad's bonnet.
 - **[BarakahAid](https://github.com/Leader437/BarakahAid)**: a donation platform, built with a small team in React and NestJS.
 - **[Vision-pro](https://github.com/Leader437/Vision-pro)**: Apple's homework, copied on purpose to get good at GSAP.
 
-## What's in his toolbox
+## What's in my toolbox
 
 <p><img src="assets/stickers.svg" width="100%" alt="React, TypeScript, Figma, Node.js, NestJS, GSAP, PostgreSQL, Express, Webflow, MongoDB, Tailwind, SQLite and Redux"></p>
 
 Stuck at the bottom of the box: JavaScript, HTML, CSS, Sass, MySQL, Vite and Git.
 
-## How he got here
+## How I got here
 
 | When | What happened |
 | :-- | :-- |
 | **2023** | Opened a code editor in July and made a page for a coffee shop. Three weeks later, a sneaker store. |
 | **2023** | Made it official: a computer science degree at Air University. Three certificates from Meta came on the side. |
 | **2024** | Joined Devcir, a remote agency, as a MERN stack developer. |
-| **2025** | People started trusting him with their websites. One of them cleans barbecues. |
+| **2025** | People started trusting me with their websites. One of them cleans barbecues. |
 | **2026** | Réno Énergie, WapsiLoad and Stockforge. Front end, back end, the lot. |
 
-He lives in Burewala, Pakistan. Most of his client work lives in Canada. I live here.
+I live in Burewala, Pakistan. Most of my client work lives in Canada.
 
 <br>
 
-<p><a href="mailto:connect.saifurrehman@gmail.com?subject=Project%20idea"><img src="assets/footer.svg" width="100%" alt="That's all of me. Now talk to him."></a></p>
+<p><a href="mailto:connect.saifurrehman@gmail.com?subject=Project%20idea"><img src="assets/footer.svg" width="100%" alt="That's the code. Now talk to me."></a></p>
 
 **[connect.saifurrehman@gmail.com](mailto:connect.saifurrehman@gmail.com)** · [LinkedIn](https://www.linkedin.com/in/saif-developer/) · [Upwork](https://www.upwork.com/freelancers/~0127e549739810c4bb) · [CodePen](https://codepen.io/leader437) · [Stack Overflow](https://stackoverflow.com/users/20696757) · [Instagram](https://instagram.com/__saif.dev)
