@@ -1,28 +1,114 @@
-<h1 align="center">Hi 👋, I'm Saif ur Rehman Zahid</h1>
-<h3 align="center">A passionate fullstack developer from Pakistan</h3>
-
-- 🔭 I’m currently working on [BarakahAid](https://github.com/Leader437/BarakahAid.git)
-
-- 🌱 I’m currently learning **Typescript**
-
-- 👨‍💻 All of my projects are available at [My Portfolio](https://leader437.github.io/Main-Portfolio/)
-
-- 💬 Ask me about **Html, Css, Scss, Tailwind, Javascript, React, Node, Express, Nest, Webflow**
-
-- 📫 How to reach me **connect.saifurrehman@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://codepen.io/leader437" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" alt="leader437" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/saif-developer" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="saif-developer" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/20696757" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="20696757" height="30" width="40" /></a>
-<a href="https://fb.com/100094552680588" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="100094552680588" height="30" width="40" /></a>
-<a href="https://instagram.com/__saif.dev" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="__saif.dev" height="30" width="40" /></a>
+<p>
+<a href="mailto:connect.saifurrehman@gmail.com?subject=Project%20idea">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/header-phone.svg">
+    <img src="assets/header.svg" width="100%" alt="Hi. I'm the README. He's building. Saif ur Rehman Zahid, full-stack developer.">
+  </picture>
+</a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nestjs.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-plain.svg" alt="nestjs" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://webpack.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/d00d0969292a6569d45b06d3f350f463a0107b0d/icons/webpack/webpack-original-wordmark.svg" alt="webpack" width="40" height="40"/> </a> </p>
+He builds the page people see, and everything working behind it: logins, payments, admin panels, the database. His website already does the talking, so I asked for a turn.
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=leader437&show_icons=true&locale=en&layout=compact" alt="leader437" /></p>
+<p>
+  <a href="mailto:connect.saifurrehman@gmail.com?subject=Project%20idea"><img src="assets/btn-idea.svg" height="42" alt="Send him your idea"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/saif-developer/"><img src="assets/btn-linkedin.svg" height="42" alt="LinkedIn"></a>&nbsp;
+  <a href="https://www.upwork.com/freelancers/~0127e549739810c4bb"><img src="assets/btn-upwork.svg" height="42" alt="Upwork"></a>
+</p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=leader437&theme=dark" alt="leader437" /></p>
+## Meet the family
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://wapsiload.vercel.app"><img src="assets/wapsiload.webp" width="100%" alt="WapsiLoad home page"></a>
+      <h3>WapsiLoad</h3>
+      Can't stand waste. Trucks drive home half empty, so it sells the gap by the kilo. Made at a webathon by a team of two: Saif did the design and the front end.
+      <br><br>
+      <code>React</code> <code>TypeScript</code> <code>NestJS</code> <code>PostgreSQL</code>
+      <br><br>
+      <a href="https://wapsiload.vercel.app"><b>Visit</b></a> · <a href="https://github.com/Leader437/webathon-project"><b>Code</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/stockforge.webp" width="100%" alt="Stockforge stock dashboard, filled with made-up data">
+      <h3>Stockforge</h3>
+      The serious one. Works in a medicine shop: counts the stock, writes the bills, knows which cough syrup expires first. Saif built all of it.
+      <br><br>
+      <code>Electron</code> <code>React</code> <code>TypeScript</code> <code>SQLite</code>
+      <br><br>
+      Private app. The data in the picture is made up.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://www.renoenergie.ca/"><img src="assets/reno-energie.webp" width="100%" alt="Réno Énergie home page"></a>
+      <h3>Réno Énergie</h3>
+      Speaks French and helps Canadian homes waste less heat. Built with Persee.
+      <br><br>
+      <code>Webflow</code> <code>GSAP</code> <code>Lenis</code>
+      <br><br>
+      <a href="https://www.renoenergie.ca/"><b>Visit</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://www.barbexcleaning.ca/"><img src="assets/barbex.webp" width="100%" alt="Barbex home page"></a>
+      <h3>Barbex</h3>
+      Cleans barbecues for a living, and is quietly judging your grill. Built with Persee.
+      <br><br>
+      <code>Webflow</code>
+      <br><br>
+      <a href="https://www.barbexcleaning.ca/"><b>Visit</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://www.agencefounders.com/"><img src="assets/founders.webp" width="100%" alt="Agence Founders home page"></a>
+      <h3>Founders</h3>
+      The dramatic one. Its people shoot commercials, so it never just loads. It makes an entrance.
+      <br><br>
+      <code>Webflow</code> <code>GSAP</code>
+      <br><br>
+      <a href="https://www.agencefounders.com/"><b>Visit</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://www.agencepersee.com/"><img src="assets/persee.webp" width="100%" alt="Agence Persee home page"></a>
+      <h3>Persee</h3>
+      The cool cousin. Wears black and red, rarely sits still.
+      <br><br>
+      <code>Webflow</code> <code>GSAP</code>
+      <br><br>
+      <a href="https://www.agencepersee.com/"><b>Visit</b></a>
+    </td>
+  </tr>
+</table>
+
+## Go on, read his code
+
+You're on GitHub. I know why you're here.
+
+- **[portfolio-v3](https://github.com/Leader437/portfolio-v3)**: my big sister, the website. Plain HTML, CSS and JavaScript, and she never stops talking.
+- **[webathon-project](https://github.com/Leader437/webathon-project)**: everything under WapsiLoad's bonnet.
+- **[BarakahAid](https://github.com/Leader437/BarakahAid)**: a donation platform, built with a small team in React and NestJS.
+- **[Vision-pro](https://github.com/Leader437/Vision-pro)**: Apple's homework, copied on purpose to get good at GSAP.
+
+## What's in his toolbox
+
+<p><img src="assets/stickers.svg" width="100%" alt="React, TypeScript, Figma, Node.js, NestJS, GSAP, PostgreSQL, Express, Webflow, MongoDB, Tailwind, SQLite and Redux"></p>
+
+Stuck at the bottom of the box: JavaScript, HTML, CSS, Sass, MySQL, Vite and Git.
+
+## How he got here
+
+| When | What happened |
+| :-- | :-- |
+| **2023** | Opened a code editor in July and made a page for a coffee shop. Three weeks later, a sneaker store. |
+| **2023** | Made it official: a computer science degree at Air University. Three certificates from Meta came on the side. |
+| **2024** | Joined Devcir, a remote agency, as a MERN stack developer. |
+| **2025** | People started trusting him with their websites. One of them cleans barbecues. |
+| **2026** | Réno Énergie, WapsiLoad and Stockforge. Front end, back end, the lot. |
+
+He lives in Burewala, Pakistan. Most of his client work lives in Canada. I live here.
+
+<br>
+
+<p><a href="mailto:connect.saifurrehman@gmail.com?subject=Project%20idea"><img src="assets/footer.svg" width="100%" alt="That's all of me. Now talk to him."></a></p>
+
+**[connect.saifurrehman@gmail.com](mailto:connect.saifurrehman@gmail.com)** · [LinkedIn](https://www.linkedin.com/in/saif-developer/) · [Upwork](https://www.upwork.com/freelancers/~0127e549739810c4bb) · [CodePen](https://codepen.io/leader437) · [Stack Overflow](https://stackoverflow.com/users/20696757) · [Instagram](https://instagram.com/__saif.dev)
