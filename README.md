@@ -112,10 +112,10 @@ I'm Saif, a full-stack developer from Burewala, Pakistan. I design and build lan
 <p align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="https://streak-stats.demolab.com?user=Leader437&amp;background=1c1917&amp;border=1c1917&amp;ring=f54900&amp;fire=ff6a2b&amp;currStreakNum=f5f5f4&amp;sideNums=f5f5f4&amp;currStreakLabel=ff6a2b&amp;sideLabels=f5f5f4&amp;dates=a8a29e&amp;stroke=44403c">
-    <img src="https://streak-stats.demolab.com?user=Leader437&amp;background=1c1917&amp;border=1c1917&amp;ring=f54900&amp;fire=ff6a2b&amp;currStreakNum=f5f5f4&amp;sideNums=f5f5f4&amp;currStreakLabel=ff6a2b&amp;sideLabels=f5f5f4&amp;dates=a8a29e&amp;stroke=44403c&amp;card_width=834" width="834" vspace="3" alt="Total contributions, current streak and longest streak">
+    <img src="https://streak-stats.demolab.com?user=Leader437&amp;background=1c1917&amp;border=1c1917&amp;ring=f54900&amp;fire=ff6a2b&amp;currStreakNum=f5f5f4&amp;sideNums=f5f5f4&amp;currStreakLabel=ff6a2b&amp;sideLabels=f5f5f4&amp;dates=a8a29e&amp;stroke=44403c&amp;card_width=804" width="804" vspace="3" alt="Total contributions, current streak and longest streak">
   </picture>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Leader437&amp;bg_color=1c1917&amp;title_color=ff6a2b&amp;text_color=f5f5f4&amp;border_color=1c1917&amp;icon_color=ff6a2b" width="415" vspace="3" alt="Languages I use most, by repository">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Leader437&amp;bg_color=1c1917&amp;title_color=ff6a2b&amp;text_color=f5f5f4&amp;border_color=1c1917&amp;icon_color=ff6a2b" width="415" vspace="3" alt="Languages I use most, by commit">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Leader437&amp;bg_color=1c1917&amp;title_color=ff6a2b&amp;text_color=f5f5f4&amp;border_color=1c1917&amp;icon_color=ff6a2b" width="400" vspace="3" alt="Languages I use most, by repository">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Leader437&amp;bg_color=1c1917&amp;title_color=ff6a2b&amp;text_color=f5f5f4&amp;border_color=1c1917&amp;icon_color=ff6a2b" width="400" vspace="3" alt="Languages I use most, by commit">
 </p>
 
 ## Find me
