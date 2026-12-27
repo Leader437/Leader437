@@ -15,10 +15,10 @@
   </picture>
 </h3>
 
-I'm Saif, a full-stack developer. I design and build landing pages, and the systems that run behind a business: logins, payments, admin panels, stock, billing and the database underneath.
+I'm Saif, a full-stack developer from Burewala, Pakistan, and most of my clients so far are in Canada. I design and build landing pages, and the systems that run behind a business: logins, payments, admin panels, stock, billing and the database underneath.
 
 <p align="center">
-  <picture><source media="(max-width: 600px)" srcset="assets/about-phone.svg"><img src="assets/about.svg" width="828" alt="I live in Burewala, Pakistan. Most of my clients live in Canada. Building for clients since 2024. Computer science at Air University, plus three certificates from Meta."></picture>
+  <picture><source media="(max-width: 600px)" srcset="assets/about-phone.svg"><img src="assets/about.svg" width="828" alt="I work from Pakistan. You can be anywhere. Building for clients since 2024. Computer science at Air University, plus three certificates from Meta."></picture>
 </p>
 
 <h3>
